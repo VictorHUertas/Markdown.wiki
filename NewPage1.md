@@ -6,7 +6,7 @@
 
 **Choose the right option**
 
-[x] yes
-[ ] No
+* [x] yes
+* [ ] No
 
 ![Savior](https://i.imgur.com/ujzJnWH.jpg)
