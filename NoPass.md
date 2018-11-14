@@ -1,12 +1,12 @@
 PAINA2
 
-***C U R S I V A***
+***R A Y  I S  A L I V E ***
 
 
-*je
+* [ X ] Yes
 * ej
 * je
 
-> ejem ejem...> 
+> Marte es el mejor planeta del mundo...> 
 
 ![No Pass](https://i.imgur.com/8Io0weq.jpg)
