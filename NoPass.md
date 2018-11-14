@@ -7,6 +7,6 @@ PAINA2
 * ej
 * je
 
-> Marte es el mejor planeta del mundo...> 
+> "Marte es el mejor planeta del mundo..." 
 
 ![No Pass](https://i.imgur.com/8Io0weq.jpg)
