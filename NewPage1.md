@@ -8,4 +8,4 @@ lul
 [x] yes
 [ ] No
 
-[Savior](https://imgur.com/a/660Sled)
+![Savior](https://i.imgur.com/ujzJnWH.jpg)
