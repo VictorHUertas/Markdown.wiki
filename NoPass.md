@@ -1,11 +1,11 @@
 PAINA2
 
-***R A Y  I S  A L I V E ***
+***R A Y  I S  A L I V E***
 
 
 * [ X ] Yes
-* ej
-* je
+* M A Y H A P S
+* lul
 
 > "Marte es el mejor planeta del mundo..." 
 
