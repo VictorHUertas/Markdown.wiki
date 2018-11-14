@@ -1,9 +1,10 @@
-lul
+**TYPES OF LOL:**
 
-* Lista
-* Lista
+* lol
+* lel
+*lul
 
-**Negrita**
+**Choose the right option**
 
 [x] yes
 [ ] No
